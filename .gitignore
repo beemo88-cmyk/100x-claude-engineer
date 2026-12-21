@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 .100x/
 .DS_Store
+
+# Project-local diagnostic runtime
+.opencode-runtime/

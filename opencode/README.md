@@ -152,3 +152,16 @@ https://opencode.ai/docs/migrate-v1/.
 Original source: https://github.com/RitOnchain/100x-claude-engineer (MIT).
 Adapter based on fork commit `08032dd33c1d34a14095edff2a7f8b1a4604cc1b`.
 See the root LICENSE.
+
+## Current maintenance baseline
+
+The subsequent live OpenCode V1 audit registered both agents, all seven commands
+and all seven skills. All 24 engine tests and five adapter tests passed.
+From the toolkit root, repeat registration using:
+
+```bash
+python3 -B opencode_doctor.py --bootstrap
+```
+
+See the root TOOLKIT_MAINTENANCE.md for regression and release discipline.
+Real model responses and desktop-specific permission prompts remain untested.

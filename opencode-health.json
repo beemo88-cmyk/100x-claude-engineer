@@ -1,0 +1,40 @@
+{
+  "profile_directory": "opencode/overlay",
+  "agents": {
+    "100x-engineer": {
+      "mode": "primary",
+      "permissions": {
+        "bash": "ask",
+        "edit": "ask",
+        "external_directory": "deny"
+      }
+    },
+    "100x-senior-reviewer": {
+      "mode": "subagent",
+      "permissions": {
+        "bash": "deny",
+        "edit": "deny",
+        "external_directory": "deny"
+      }
+    }
+  },
+  "commands": [
+    "100x-map",
+    "100x-plan",
+    "100x-build",
+    "100x-fix",
+    "100x-review",
+    "100x-unslop",
+    "100x-status"
+  ],
+  "skills": [
+    "100x-map",
+    "100x-plan",
+    "100x-build",
+    "100x-fix",
+    "100x-review",
+    "100x-unslop",
+    "100x-status"
+  ],
+  "root_files": []
+}
