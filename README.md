@@ -36,6 +36,8 @@ Type `/100x:build a Telegram agent that handles all my GTM` and your senior arch
 
 ## Install
 
+**Using OpenCode instead of Claude Code?** See the [100x Engineer for OpenCode adapter](opencode/README.md) for native skills, commands, installation and tests. No Claude subscription required.
+
 In Claude Code:
 
 ```text
